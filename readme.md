@@ -86,6 +86,7 @@ Awesome Pixel Art is a repository specifically dedicated to creating and learnin
 ## Tools
 
 ### Editors
+- [MotifSmith Image to Pixel Art](https://motifsmith.com/image-to-pixel-art) - Free browser tool to convert images into crisp pixel art grids for sprites, Perler beads, and craft charts.
 - [Aseprite](http://aseprite.org/) - Paid and source-available, works on Linux, macOS and Windows. Awesome UI with a lot of nifty tools to ease pixel art creation.
 - [Pixen](https://pixenapp.com/) - Paid, works on macOS and iOS. Superb OS integration, create pixel art on a tablet using pressure-sensitive drawing.
 - [Pro Motion](http://www.cosmigo.com/pixel_animation_software) - Paid with trial, works on Windows. Advanced features tailored to creating pixel art for games.
