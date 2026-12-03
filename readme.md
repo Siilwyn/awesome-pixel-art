@@ -97,6 +97,7 @@ Awesome Pixel Art is a repository specifically dedicated to creating and learnin
 - [Draw!](https://pixel.drawbang.com) - Editor for creating tiny GIF animations. Open source and free, works in the browser.
 - [Tessarium](https://joelj.itch.io/tessarium) - Free with paid upgrade, works on Linux, macOS, Windows and in the browser. Tile-first level editor where editing a tile updates every placement.
 - [Gribble](https://gribble.app) - Free with cloud upgrades. Cross-platform on web, Android and iOS with sync, pixel UI and community features.
+- [Pixlove](https://pixlove.org/) - Free, works in the browser and as an offline PWA. Layers, animation and text layers, plus a community gallery and challenges.
 
 ### Miscellaneous
 - [Broider](https://maxbittker.github.io/broider/) - Make 9-patch borders, export as CSS.
