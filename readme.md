@@ -99,6 +99,8 @@ Awesome Pixel Art is a repository specifically dedicated to creating and learnin
 - [Gribble](https://gribble.app) - Free with cloud upgrades. Cross-platform on web, Android and iOS with sync, pixel UI and community features.
 - [Pixlove](https://pixlove.org/) - Free, works in the browser and as an offline PWA. Layers, animation and text layers, plus a community gallery and challenges.
 
+- [Spritemo Pixel Art Sprite Sheet Generator](https://spritemo.com/pixel-art-sprite-sheet-generator) - Free tier with paid upgrades, works in the browser. Generate crisp 16-bit and 32-bit pixel art sprite sheets with native RGBA transparency, atlases, and optional 2.5D normal maps.
+
 ### Miscellaneous
 - [Broider](https://maxbittker.github.io/broider/) - Make 9-patch borders, export as CSS.
 - [pixeldudesmaker](https://0x72.itch.io/pixeldudesmaker) - Small character generator, including basic animation.
