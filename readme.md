@@ -66,6 +66,7 @@ Awesome Pixel Art is a repository specifically dedicated to creating and learnin
 
 ### Other
 - [Lospec palette list](https://lospec.com/palette-list) - Collection of color palettes for pixel art with examples and artist information.
+- [TuKuai OS](https://xn--udsye.art/) - Retro pixel-art cyberpunk interactive personal Web OS featuring custom pixel typography, desktop windows, retro game emulators, and animated pixel art.
 
 ## Community
 
