@@ -104,3 +104,4 @@ Awesome Pixel Art is a repository specifically dedicated to creating and learnin
 - [pixeldudesmaker](https://0x72.itch.io/pixeldudesmaker) - Small character generator, including basic animation.
 - [PixelArtChallenge](https://pixelartchallenge.net) - Pixel art recreation challenges, practice solo or compete in real-time 1v1 matches.
 - [Palette Extractor](https://pixelpixi.github.io/spritewright/palette-extractor/) - Free and works in the browser. Pull a sprite's exact palette, export .gpl, Lospec .hex, CSS or JSON.
+- [Celpix](https://celpix.app/) - Free browser-based sprite sheet toolkit (packer with foot alignment, onion-skin animator, BFS auto-slicer, [spritesheet to gif](https://celpix.app/tools/spritesheet-to-gif/) converter, and Sparrow XML parser). Runs 100% locally with no signup; core engine is MIT-licensed ([celpix-engine](https://github.com/wangbohua2942/celpix-engine)).
